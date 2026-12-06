@@ -24,7 +24,7 @@ pip install localstack-core
 
 ## الكلمات اللي بتضيفها
 
-**2619 عنصراً عربياً** (الدوال: 1949، الثوابت: 670).
+**2614 عنصراً عربياً** (الدوال: 1947، الثوابت: 667).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -76,8 +76,6 @@ pip install localstack-core
 | `لوكالستاك_إعداد_ين_دوكير` | `localstack.config.in_docker` | دالة |
 | `لوكالستاك_إعداد_ينتيرنال_سيرفيك_ورل` | `localstack.config.internal_service_url` | دالة |
 | `لوكالستاك_إعداد_ينيت_ديريكتوريس` | `localstack.config.init_directories` | دالة |
-| `لوكالستاك_اوس_اكاونتس_جلب_اكاونت_يد_فروم_اكسيس_مفتاح_يد` | `localstack.aws.accounts.get_account_id_from_access_key_id` | دالة |
-| `لوكالستاك_اوس_اكاونتس_يكستراكت_اكاونت_يد_فروم_اكسيس_مفتاح_يد` | `localstack.aws.accounts.extract_account_id_from_access_key_id` | دالة |
 | `لوكالستاك_اوس_باتشيس_ابلي_اوس_رونتيم_باتشيس` | `localstack.aws.patches.apply_aws_runtime_patches` | دالة |
 | `لوكالستاك_اوس_باتشيس_باتش_موتو_يام_إعداد` | `localstack.aws.patches.patch_moto_iam_config` | دالة |
 | `لوكالستاك_اوس_باتشيس_باتش_موتو_ينستانك_تراكير_ميتا` | `localstack.aws.patches.patch_moto_instance_tracker_meta` | دالة |
@@ -2140,9 +2138,6 @@ pip install localstack-core
 | `لوكالستاك_إعداد_يكستيرنال_سيرفيك_PORTS_START` | `localstack.config.EXTERNAL_SERVICE_PORTS_START` | ثابت |
 | `لوكالستاك_إعداد_ينابل_إعداد_وبداتيس` | `localstack.config.ENABLE_CONFIG_UPDATES` | ثابت |
 | `لوكالستاك_إعداد_ينتيرنال_ريساورك_اكاونت` | `localstack.config.INTERNAL_RESOURCE_ACCOUNT` | ثابت |
-| `لوكالستاك_اوس_اكاونتس_AWS_اكسيس_KEY_الفابيت` | `localstack.aws.accounts.AWS_ACCESS_KEY_ALPHABET` | ثابت |
-| `لوكالستاك_اوس_اكاونتس_افتراضي_AWS_اكاونت_ID` | `localstack.aws.accounts.DEFAULT_AWS_ACCOUNT_ID` | ثابت |
-| `لوكالستاك_اوس_اكاونتس_اكاونت_وفسيت` | `localstack.aws.accounts.ACCOUNT_OFFSET` | ثابت |
 | `لوكالستاك_اوس_سبيك_فيرسيون` | `localstack.aws.spec.VERSION` | ثابت |
 | `لوكالستاك_اوس_سبيك_لوكالستاك_بويلتين_DATA_PATH` | `localstack.aws.spec.LOCALSTACK_BUILTIN_DATA_PATH` | ثابت |
 | `لوكالستاك_اوس_كونيكت_AWS_ريجيون_US_EAST_1` | `localstack.aws.connect.AWS_REGION_US_EAST_1` | ثابت |
