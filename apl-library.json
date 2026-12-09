@@ -1,20 +1,20 @@
 {
-  "name": "localstack_core",
-  "package": "localstack-core",
-  "version": "1.0.0",
-  "title": "مكتبة localstack_core — مكتبة localstack للغة APL للغة APL",
-  "description": "مكتبة localstack للغة APL. كلمات عربية للغة APL تلف حزمة localstack.",
-  "entry": "localstack_core_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "localstack-core"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "localstack_core"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-localstack_core"
+ "name": "localstack_core",
+ "package": "localstack-core",
+ "version": "1.0.0",
+ "title": "مكتبة localstack_core للغة APL",
+ "description": "مكتبة localstack للغة APL. كلمات عربية للغة APL تلف حزمة localstack.",
+ "entry": "localstack_core_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "localstack-core"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "localstack_core"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-localstack_core"
 }
